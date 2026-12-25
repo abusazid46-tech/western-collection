@@ -1,0 +1,26 @@
+{
+    "name": "westerncollection/backend",
+    "type": "project",
+    "description": "Western Collection Luxury eCommerce PHP Laravel 11 Backend & Executive Admin Dashboard",
+    "keywords": ["laravel", "ecommerce", "luxury", "fashion", "westerncollection"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2|^8.3",
+        "laravel/framework": "^11.0",
+        "laravel/tinker": "^2.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
